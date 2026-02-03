@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://vhpgsqyko2qk"]
+
+[ext_resource type="PackedScene" uid="uid://bgd87q6vd8n2p" path="res://Player.tscn" id="1_c6gwx"]
+[ext_resource type="PackedScene" uid="uid://dseris4gr2dje" path="res://player_camera.tscn" id="3_bcbcq"]
+[ext_resource type="PackedScene" uid="uid://b4b23k08ob32t" path="res://environment.tscn" id="3_js7pq"]
+[ext_resource type="PackedScene" uid="uid://bgjhtj2ujq8qu" path="res://testing.tscn" id="4_js7pq"]
+
+[node name="Node3D" type="Node3D" unique_id=928710026]
+
+[node name="Environment" parent="." unique_id=895020249 instance=ExtResource("3_js7pq")]
+
+[node name="PlayerCamera" parent="." unique_id=1679912080 instance=ExtResource("3_bcbcq")]
+target_path = NodePath("../Player")
+
+[node name="Player" parent="." unique_id=1974698774 instance=ExtResource("1_c6gwx")]
+
+[node name="envoriment" parent="." unique_id=642949433 instance=ExtResource("4_js7pq")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -28.109232, 0)

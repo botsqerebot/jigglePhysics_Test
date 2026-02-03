@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://by6o53q0rxo8k"]
+
+[ext_resource type="PackedScene" uid="uid://wat2sq2i2jcm" path="res://envoriment.glb" id="1_wcbw0"]
+
+[node name="Node3D" type="Node3D" unique_id=1018558017]
+
+[node name="envoriment" parent="." unique_id=642949433 instance=ExtResource("1_wcbw0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -20.989574, 1)
+
+[node name="CollisionPolygon3D" type="CollisionPolygon3D" parent="." unique_id=800976375]

@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://b4b23k08ob32t"]
+
+[sub_resource type="PhysicalSkyMaterial" id="PhysicalSkyMaterial_te0mf"]
+
+[sub_resource type="Sky" id="Sky_x16oa"]
+sky_material = SubResource("PhysicalSkyMaterial_te0mf")
+
+[sub_resource type="Environment" id="Environment_wjtrd"]
+background_mode = 2
+sky = SubResource("Sky_x16oa")
+ssr_enabled = true
+ssao_enabled = true
+ssil_enabled = true
+sdfgi_enabled = true
+glow_enabled = true
+
+[node name="Environment" type="Node3D" unique_id=895020249]
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1294118738]
+transform = Transform3D(0.75332236, 0.63040596, 0.18733336, 0.118379995, -0.4101826, 0.9042878, 0.6469093, -0.6590437, -0.38362718, 0, 1.0567645, 0)
+light_energy = 3.0
+shadow_enabled = true
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1126308449]
+environment = SubResource("Environment_wjtrd")
