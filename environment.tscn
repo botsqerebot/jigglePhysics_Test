@@ -8,11 +8,6 @@ sky_material = SubResource("PhysicalSkyMaterial_te0mf")
 [sub_resource type="Environment" id="Environment_wjtrd"]
 background_mode = 2
 sky = SubResource("Sky_x16oa")
-ssr_enabled = true
-ssao_enabled = true
-ssil_enabled = true
-sdfgi_enabled = true
-glow_enabled = true
 
 [node name="Environment" type="Node3D" unique_id=895020249]
 

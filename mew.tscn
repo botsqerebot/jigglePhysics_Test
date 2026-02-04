@@ -1,0 +1,58 @@
+[gd_scene format=3 uid="uid://c8buyvvelqnx8"]
+
+[ext_resource type="PackedScene" uid="uid://c4g1t0jp7sllf" path="res://characters/Mew.glb" id="1_apxnc"]
+
+[node name="Mew" unique_id=2095850979 instance=ExtResource("1_apxnc")]
+transform = Transform3D(0.3, 0, 0, 0, 0.3, 0, 0, 0, 0.3, 0.15134937, 0, -0.24572396)
+
+[node name="Skeleton3D" parent="Armature" parent_id_path=PackedInt32Array(1332823891) index="0" unique_id=397146651]
+transform = Transform3D(0.9999931, -0.0029994538, 0.0021695024, 0.002998712, 0.99999535, 0.000344808, -0.0021705271, -0.00033829611, 0.99999756, 0, 0, 0)
+
+[node name="SpringBoneSimulator3D" type="SpringBoneSimulator3D" parent="Armature/Skeleton3D" index="1" unique_id=584646660]
+setting_count = 2
+settings/0/root_bone_name = "Bone.010"
+settings/0/root_bone = 7
+settings/0/end_bone_name = "Bone.011"
+settings/0/end_bone = 8
+settings/0/extend_end_bone = false
+settings/0/center_from = 0
+settings/0/individual_config = false
+settings/0/rotation_axis = 3
+settings/0/radius/value = 0.02
+settings/0/radius/damping_curve = null
+settings/0/stiffness/value = 2.1
+settings/0/stiffness/damping_curve = null
+settings/0/drag/value = 0.4
+settings/0/drag/damping_curve = null
+settings/0/gravity/value = 0.0
+settings/0/gravity/damping_curve = null
+settings/0/gravity/direction = Vector3(0, -1, 0)
+settings/0/joints/0/bone_name = "Bone.010"
+settings/0/joints/0/bone = 7
+settings/0/joints/1/bone_name = "Bone.011"
+settings/0/joints/1/bone = 8
+settings/0/enable_all_child_collisions = true
+settings/0/exclude_collision_count = 0
+settings/1/root_bone_name = "Bone.008"
+settings/1/root_bone = 10
+settings/1/end_bone_name = "Bone.009"
+settings/1/end_bone = 11
+settings/1/extend_end_bone = false
+settings/1/center_from = 0
+settings/1/individual_config = false
+settings/1/rotation_axis = 3
+settings/1/radius/value = 0.02
+settings/1/radius/damping_curve = null
+settings/1/stiffness/value = 2.1
+settings/1/stiffness/damping_curve = null
+settings/1/drag/value = 0.4
+settings/1/drag/damping_curve = null
+settings/1/gravity/value = 0.0
+settings/1/gravity/damping_curve = null
+settings/1/gravity/direction = Vector3(0, -1, 0)
+settings/1/joints/0/bone_name = "Bone.008"
+settings/1/joints/0/bone = 10
+settings/1/joints/1/bone_name = "Bone.009"
+settings/1/joints/1/bone = 11
+settings/1/enable_all_child_collisions = true
+settings/1/exclude_collision_count = 0

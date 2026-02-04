@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://bgd87q6vd8n2p"]
 
-[ext_resource type="Script" path="res://player.gd" id="1_xhfnw"]
+[ext_resource type="Script" uid="uid://daxmdylnrmu3f" path="res://player.gd" id="1_xhfnw"]
+[ext_resource type="PackedScene" uid="uid://dx8xmjny621fq" path="res://mew_v_2.tscn" id="2_kpjcp"]
 
 [sub_resource type="CapsuleMesh" id="CapsuleMesh_0rwas"]
 
@@ -13,7 +14,12 @@ axis_lock_angular_z = true
 script = ExtResource("1_xhfnw")
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1229933360]
+visible = false
 mesh = SubResource("CapsuleMesh_0rwas")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1172336477]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
 shape = SubResource("CapsuleShape3D_xhfnw")
+
+[node name="MewV2" parent="." unique_id=1057736196 instance=ExtResource("2_kpjcp")]
+transform = Transform3D(0.3, 0, 0, 0, 0.3, 0, 0, 0, 0.3, 0, 0.68293095, 0)
